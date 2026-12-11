@@ -29,8 +29,8 @@ struct ButtonData
 };
 
 ButtonData buttons[2] = {
-  {BUTTON_LEFT, 0, HIGH, HIGH, false},
-  {BUTTON_RIGHT, 0, HIGH, HIGH, false}
+  {BUTTON_LEFT, 0, LOW, LOW, false},
+  {BUTTON_RIGHT, 0, LOW, LOW, false}
 };
 
 void checkButton(int player) 
@@ -68,7 +68,6 @@ void inputUpdate()
 {
     checkButton(0);
     checkButton(1);
-    getDifficulty();
 }
 
 bool getButtonState(int player)

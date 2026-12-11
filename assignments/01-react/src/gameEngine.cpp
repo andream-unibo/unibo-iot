@@ -188,9 +188,9 @@ void gameEngineUpdate() {
 
     switch (currentState) {
         case GAME_STATES::WELCOME:
-            if (player1Button && player2Button) {
+            if (isClicked(PLAYER_1) && isClicked(PLAYER_2)) {
                 changeState(GAME_STATES::GAME_START);
-            } else if (player1Button || player2Button) {
+            } else if (isClicked(PLAYER_1) || isClicked(PLAYER_2)) {
                 stateTimerStart = millis();
             } else if (millis() - stateTimerStart > SLEEP_TIME) {
                 gameSleep();
